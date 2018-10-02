@@ -91,3 +91,5 @@ git pull
 git merge --no-ff {GITHUB-USERNAME}-{ISSUE-NUMBER}-{ShortDescription}
 git push
 ```
+
+7) Done! Your changes should reflect on our [production site](https://daviscsclub.org)! We use [netlify](https://www.netlify.com) to run our builds (which are triggered by pushes to production). Please contact any of the officers / members of this tech team for any further questions. Happy coding!
