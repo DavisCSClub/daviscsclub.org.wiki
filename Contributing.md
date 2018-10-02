@@ -51,6 +51,8 @@ git checkout -b bryngo-4-NavBarFix
 Make sure you are on your working branch at this point. To extend the earlier example, I would run `git branch -a` and make sure it tells me I am on branch `bryngo-4-NavBarFix`. Then run
 
 ```
+git add .
+git commit -m "enter a useful commit message here"
 git push -u origin bryngo-4-NavBarFix
 ```
 
