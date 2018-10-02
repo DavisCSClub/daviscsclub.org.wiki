@@ -97,7 +97,7 @@ git push
 
 **TLDR;**
 1) Assign yourself an issue.
-2) Branch off with the {GITHUB-USERNAME}-{ISSUE-NUMBER}-{ShortDescription} naming convention.
+2) Branch off with the `{GITHUB-USERNAME}-{ISSUE-NUMBER}-{ShortDescription}` naming convention.
 3) Do your changes and QA / test. 
 4) Push your branch upstream.
 5) Merge + push your branch into dev.
