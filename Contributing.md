@@ -92,14 +92,14 @@ git merge --no-ff {GITHUB-USERNAME}-{ISSUE-NUMBER}-{ShortDescription}
 git push
 ```
 
-7) Done! Your changes should reflect on our [production site](https://daviscsclub.org)! We use [netlify](https://www.netlify.com) to run our builds (which are triggered by pushes to production). Please contact any of the officers / members of this tech team for any further questions. Happy coding!
+7) Done! Your changes should reflect on our [production site](https://daviscsclub.org)! We use [netlify](https://www.netlify.com) to run our builds (which are triggered by pushes to production). Please contact any of the officers/members of this tech team for any further questions. Happy coding!
 
 
-**TLDR;**
+**TL;DR**
 1) Assign yourself an issue.
 2) Branch off with the `{GITHUB-USERNAME}-{ISSUE-NUMBER}-{ShortDescription}` naming convention.
 3) Do your changes and QA / test. 
 4) Push your branch upstream.
 5) Merge + push your branch into dev.
 6) Merge + push your branch into prod.
-7) Results.
+7) Results. Netlify is our host, auto builds on changes to master branch. 
